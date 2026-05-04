@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SAP Exam Practice (120 MCQs)</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand__title">SAP Exam Practice</div>
+        <div class="brand__subtitle">120 questions • full or 4×30 segment tests</div>
+      </div>
+
+      <div class="topbar__actions">
+        <button id="themeToggle" class="btn btn--ghost" type="button" aria-label="Toggle theme">
+          Theme
+        </button>
+        <button id="restartBtn" class="btn btn--ghost" type="button">Restart</button>
+      </div>
+    </header>
+
+    <main class="container">
+      <section id="startScreen" class="card">
+        <h1 class="h1">Start a practice exam</h1>
+        <p class="muted">
+          Questions and options will be shuffled. You can move Next/Previous and change answers anytime before
+          submission.
+        </p>
+
+        <div class="row row--wrap">
+          <label class="field field--grow">
+            <span class="field__label">Exam</span>
+            <select id="examMode" class="input" aria-label="Exam type">
+              <option value="full">Full bank (120 questions, shuffled)</option>
+              <option value="t1">Test 1 — first 30 (Q1–30, shuffled)</option>
+              <option value="t2">Test 2 — next 30 (Q31–60, shuffled)</option>
+              <option value="t3">Test 3 — next 30 (Q61–90, shuffled)</option>
+              <option value="t4">Test 4 — last 30 (Q91–120, shuffled)</option>
+            </select>
+          </label>
+
+          <label class="field">
+            <span class="field__label">Timer (minutes)</span>
+            <input id="minutesInput" class="input" type="number" min="1" max="240" value="60" />
+          </label>
+
+          <label class="field field--checkbox">
+            <input id="timerEnabled" type="checkbox" checked />
+            <span>Enable timer</span>
+          </label>
+        </div>
+
+        <div class="row">
+          <button id="startBtn" class="btn btn--primary" type="button">Start Exam</button>
+        </div>
+
+        <div class="divider"></div>
+
+        <h2 class="h2">Previous scores (this device)</h2>
+        <div id="scoreHistory" class="history muted">No attempts yet.</div>
+      </section>
+
+      <section id="examScreen" class="card hidden" aria-live="polite">
+        <div class="examHeader">
+          <div class="examHeader__left">
+            <div class="pill">
+              <span id="progressText">Question 1/120</span>
+            </div>
+            <div id="examTag" class="pill examTag hidden" aria-label="Exam type"></div>
+          </div>
+          <div class="pill pill--timer" id="timerPill" title="Time remaining">
+            <span id="timerText">--:--</span>
+          </div>
+        </div>
+
+        <div class="q">
+          <div id="qMeta" class="q__meta muted"></div>
+          <div id="qStem" class="q__stem"></div>
+        </div>
+
+        <form id="optionsForm" class="options" autocomplete="off"></form>
+
+        <div id="feedbackBox" class="feedback hidden" aria-live="polite"></div>
+
+        <div class="nav">
+          <button id="prevBtn" class="btn btn--ghost" type="button">Previous</button>
+          <button id="nextBtn" class="btn btn--ghost" type="button">Next</button>
+          <div class="nav__spacer"></div>
+          <button id="submitBtn" class="btn btn--danger" type="button">Submit</button>
+        </div>
+      </section>
+
+      <section id="resultScreen" class="card resultScreen hidden">
+        <div id="resultConfetti" class="resultConfetti" aria-hidden="true"></div>
+
+        <div class="row row--wrap row--space resultScreen__body">
+          <div>
+            <h1 class="h1">Results</h1>
+
+            <div class="scoreRevealStage">
+              <div class="scoreRevealFloor" aria-hidden="true"></div>
+              <div id="scoreReveal" class="scoreReveal">
+                <div class="scoreReveal__inner">
+                  <div class="scoreReveal__glow" aria-hidden="true"></div>
+                  <div class="scoreReveal__shine" aria-hidden="true"></div>
+                  <p class="scoreReveal__eyebrow muted">Your score</p>
+                  <div class="scoreReveal__main">
+                    <span id="scoreNum" class="scoreReveal__num">0</span>
+                    <span class="scoreReveal__slash">/</span>
+                    <span id="scoreDenom" class="scoreReveal__denom">120</span>
+                  </div>
+                  <div id="scorePercent" class="scoreReveal__percent" aria-label="Percent correct"></div>
+                  <p id="scoreAuto" class="scoreReveal__auto muted hidden"></p>
+                </div>
+              </div>
+            </div>
+
+            <div id="timeTakenText" class="muted"></div>
+          </div>
+          <div class="row">
+            <button id="reviewBtn" class="btn btn--primary" type="button">Review Answers</button>
+            <button id="backToStartBtn" class="btn btn--ghost" type="button">Back to Start</button>
+          </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <h2 class="h2">Summary</h2>
+        <div id="summaryStats" class="muted"></div>
+      </section>
+
+      <section id="reviewScreen" class="card hidden">
+        <div class="row row--wrap row--space">
+          <div>
+            <h1 class="h1">Review mode</h1>
+            <p class="muted">See your answer vs the correct answer for every question.</p>
+          </div>
+          <div class="row">
+            <button id="exitReviewBtn" class="btn btn--ghost" type="button">Exit Review</button>
+          </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <div id="reviewList" class="reviewList"></div>
+      </section>
+    </main>
+
+    <footer class="footer muted">
+      <span>Built with HTML/CSS/JS • No backend • Questions loaded from JSON</span>
+    </footer>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,1459 @@
+[
+  {
+    "id": 1,
+    "statement": "You are designing an ABAP class for a banking application. The requirement is to prevent direct modification of account balance while allowing controlled updates through specific methods.\nWhich approach should you use?\n(2 correct answers)",
+    "options": [
+      { "id": "A", "text": "Declare balance as PUBLIC" },
+      { "id": "B", "text": "Declare balance as PRIVATE" },
+      { "id": "C", "text": "Provide public setter method" },
+      { "id": "D", "text": "Allow global variable access" }
+    ],
+    "correctOptionIds": ["B", "C"],
+    "explanation": ""
+  },
+  {
+    "id": 2,
+    "statement": "A program frequently reads large internal tables using a complete key. Performance is critical and duplicate entries are not allowed.\nWhich table type should you use?",
+    "options": [
+      { "id": "A", "text": "Standard" },
+      { "id": "B", "text": "Sorted" },
+      { "id": "C", "text": "Hashed" },
+      { "id": "D", "text": "Cluster" }
+    ],
+    "correctOptionIds": ["C"],
+    "explanation": ""
+  },
+  {
+    "id": 3,
+    "statement": "In a RAP application, you need to validate user input before saving records. Invalid data should stop saving and show errors.\nWhere should this logic be implemented?",
+    "options": [
+      { "id": "A", "text": "CDS View" },
+      { "id": "B", "text": "Behavior Definition" },
+      { "id": "C", "text": "Behavior Implementation Class" },
+      { "id": "D", "text": "Service Binding" }
+    ],
+    "correctOptionIds": ["C"],
+    "explanation": ""
+  },
+  {
+    "id": 4,
+    "statement": "You are creating a CDS view where related data should only be fetched when needed, not always joined.\nWhich feature should you use?",
+    "options": [
+      { "id": "A", "text": "Join" },
+      { "id": "B", "text": "Association" },
+      { "id": "C", "text": "Annotation" },
+      { "id": "D", "text": "Filter" }
+    ],
+    "correctOptionIds": ["B"],
+    "explanation": ""
+  },
+  {
+    "id": 5,
+    "statement": "You need to retrieve exactly one record from a large database table using a key field.\nWhich statement is most efficient?",
+    "options": [
+      { "id": "A", "text": "SELECT *" },
+      { "id": "B", "text": "SELECT SINGLE" },
+      { "id": "C", "text": "SELECT UP TO 1 ROWS" },
+      { "id": "D", "text": "SELECT ENDSELECT" }
+    ],
+    "correctOptionIds": ["B"],
+    "explanation": ""
+  },
+  {
+    "id": 6,
+    "statement": "You need to restrict access to sensitive data in a CDS view without modifying application code.\nWhich approach should you use?",
+    "options": [
+      { "id": "A", "text": "WHERE clause in ABAP" },
+      { "id": "B", "text": "CDS Access Control" },
+      { "id": "C", "text": "Modify DB table" },
+      { "id": "D", "text": "UI filtering" }
+    ],
+    "correctOptionIds": ["B"],
+    "explanation": ""
+  },
+  {
+    "id": 7,
+    "statement": "Core ABAP programming\nWhat are some principles of encapsulation?\nNote: There are 2 correct answers to this question.",
+    "options": [
+      { "id": "A", "text": "Attributes can be changed by the client program directly." },
+      { "id": "B", "text": "Attributes cannot be changed." },
+      { "id": "C", "text": "Attributes can be changed through public class methods." },
+      { "id": "D", "text": "Attributes can only be changed by the class." }
+    ],
+    "correctOptionIds": ["C", "D"],
+    "explanation": ""
+  },
+  {
+    "id": 8,
+    "statement": "Core ABAP programming\nWhich statement can you use to change the contents of a row of data in an internal table?",
+    "options": [
+      { "id": "A", "text": "INSERT" },
+      { "id": "B", "text": "MODIFY" },
+      { "id": "C", "text": "APPEND" },
+      { "id": "D", "text": "UPDATE" }
+    ],
+    "correctOptionIds": ["B"],
+    "explanation": ""
+  },
+  {
+    "id": 9,
+    "statement": "In RAP, only selected fields should be visible to the UI, while others remain hidden.\nWhich object helps achieve this?",
+    "options": [
+      { "id": "A", "text": "Behavior definition" },
+      { "id": "B", "text": "Projection view" },
+      { "id": "C", "text": "Database table" },
+      { "id": "D", "text": "Service binding" }
+    ],
+    "correctOptionIds": ["B"],
+    "explanation": ""
+  },
+  {
+    "id": 10,
+    "statement": "Core ABAP programming\nWhile debugging an ABAP program, you want the program to stop whenever the value of a variable change.\nWhich of the following do you use?",
+    "options": [
+      { "id": "A", "text": "Exception" },
+      { "id": "B", "text": "Watchpoint" },
+      { "id": "C", "text": "Conditional breakpoint" },
+      { "id": "D", "text": "(Not provided in source)" }
+    ],
+    "correctOptionIds": ["B"],
+    "explanation": ""
+  },
+  {
+    "id": 11,
+    "statement": "You want to retrieve all records from a table even if matching entries don’t exist in another table.\nWhich join is correct?",
+    "options": [
+      { "id": "A", "text": "INNER JOIN" },
+      { "id": "B", "text": "LEFT OUTER JOIN" },
+      { "id": "C", "text": "RIGHT OUTER JOIN" },
+      { "id": "D", "text": "CROSS JOIN" }
+    ],
+    "correctOptionIds": ["B"],
+    "explanation": ""
+  },
+  {
+    "id": 12,
+    "statement": "You are working with date fields in an ABAP program that processes financial transactions. The system requires storing and handling dates in a standard SAP-supported format to ensure compatibility with database operations and CDS views.\nWhich ABAP data type should be used for this purpose?",
+    "options": [
+      { "id": "A", "text": "CHAR" },
+      { "id": "B", "text": "DATS" },
+      { "id": "C", "text": "NUMC" },
+      { "id": "D", "text": "STRING" }
+    ],
+    "correctOptionIds": ["B"],
+    "explanation": ""
+  },
+  {
+    "id": 13,
+    "statement": "While developing a global class in ABAP Objects, you need to define a reusable operation that can be called multiple times with different parameters.\nWhich keyword should you use to define such an operation within the class?",
+    "options": [
+      { "id": "A", "text": "FUNCTION" },
+      { "id": "B", "text": "METHOD" },
+      { "id": "C", "text": "FORM" },
+      { "id": "D", "text": "PROCEDURE" }
+    ],
+    "correctOptionIds": ["B"],
+    "explanation": ""
+  },
+  {
+    "id": 14,
+    "statement": "You are ensuring that duplicate records are not inserted in a RAP application.\nWhich feature should you use?",
+    "options": [
+      { "id": "A", "text": "Action" },
+      { "id": "B", "text": "Validation" },
+      { "id": "C", "text": "Determination" },
+      { "id": "D", "text": "Association" }
+    ],
+    "correctOptionIds": ["B"],
+    "explanation": ""
+  },
+  {
+    "id": 15,
+    "statement": "You are writing an ABAP SQL query to retrieve only specific records from a large dataset based on business conditions such as company code and fiscal year.\nWhich SQL clause should be used to filter the records effectively?",
+    "options": [
+      { "id": "A", "text": "WHERE" },
+      { "id": "B", "text": "ORDER BY" },
+      { "id": "C", "text": "GROUP BY" },
+      { "id": "D", "text": "SORT" }
+    ],
+    "correctOptionIds": ["A"],
+    "explanation": ""
+  },
+  {
+    "id": 16,
+    "statement": "You are maintaining an internal table in an ABAP program and need to update existing entries based on certain conditions, ensuring that only matching rows are modified.\nWhich statement should you use to perform this operation?",
+    "options": [
+      { "id": "A", "text": "INSERT" },
+      { "id": "B", "text": "MODIFY" },
+      { "id": "C", "text": "APPEND" },
+      { "id": "D", "text": "UPDATE" }
+    ],
+    "correctOptionIds": ["B"],
+    "explanation": ""
+  },
+  {
+    "id": 17,
+    "statement": "In ABAP, you are required to work with different types of internal tables depending on performance and access patterns, such as sequential access, sorted access, and key-based lookup.\nWhich of the following are valid internal table types in ABAP?\nNote: There are 3 correct answers.",
+    "options": [
+      { "id": "A", "text": "Standard table for sequential access" },
+      { "id": "B", "text": "Sorted table for ordered access" },
+      { "id": "C", "text": "Hashed table for fast key access" },
+      { "id": "D", "text": "Cluster table for internal processing" }
+    ],
+    "correctOptionIds": ["A", "B", "C"],
+    "explanation": ""
+  },
+  {
+    "id": 18,
+    "statement": "In a RAP-based application, you are implementing business logic such as validations, determinations, and actions that define how the business object behaves during runtime.\nWhich RAP artifact is responsible for defining such business logic?",
+    "options": [
+      { "id": "A", "text": "Projection view" },
+      { "id": "B", "text": "Behavior definition" },
+      { "id": "C", "text": "Database table" },
+      { "id": "D", "text": "Service binding" }
+    ],
+    "correctOptionIds": ["B"],
+    "explanation": ""
+  },
+  {
+    "id": 19,
+    "statement": "You are designing an ABAP SQL query where the result set needs to be displayed in a specific sorted order based on fields such as customer name or document date.\nWhich SQL clause should you use to achieve this requirement?",
+    "options": [
+      { "id": "A", "text": "GROUP BY" },
+      { "id": "B", "text": "ORDER BY" },
+      { "id": "C", "text": "FILTER" },
+      { "id": "D", "text": "SORT" }
+    ],
+    "correctOptionIds": ["B"],
+    "explanation": ""
+  },
+  {
+    "id": 20,
+    "statement": "While defining methods in ABAP Objects, you want to return a single computed value (for example, a calculated amount) from a method to the calling program.\nWhich parameter type should you use?",
+    "options": [
+      { "id": "A", "text": "IMPORTING" },
+      { "id": "B", "text": "EXPORTING" },
+      { "id": "C", "text": "CHANGING" },
+      { "id": "D", "text": "RETURNING" }
+    ],
+    "correctOptionIds": ["D"],
+    "explanation": ""
+  },
+  {
+    "id": 21,
+    "statement": "You are defining fixed values in an ABAP program that should not change during runtime, such as tax percentages or configuration constants.\nWhich ABAP keyword should be used to declare such immutable values?",
+    "options": [
+      { "id": "A", "text": "DATA" },
+      { "id": "B", "text": "CONSTANTS" },
+      { "id": "C", "text": "TYPES" },
+      { "id": "D", "text": "VALUE" }
+    ],
+    "correctOptionIds": ["B"],
+    "explanation": ""
+  },
+  {
+    "id": 22,
+    "statement": "In an ABAP SQL query, you are required to calculate the total sales amount from a set of transaction records stored in a database table.\nWhich aggregate function should you use?",
+    "options": [
+      { "id": "A", "text": "COUNT" },
+      { "id": "B", "text": "AVG" },
+      { "id": "C", "text": "SUM" },
+      { "id": "D", "text": "MAX" }
+    ],
+    "correctOptionIds": ["C"],
+    "explanation": ""
+  },
+  {
+    "id": 23,
+    "statement": "You are implementing inheritance in ABAP Objects where a subclass needs to extend the functionality of a superclass while reusing its existing logic.\nWhich syntax should you use in the class definition to establish this relationship?",
+    "options": [
+      { "id": "A", "text": "EXTENDS" },
+      { "id": "B", "text": "INHERITING FROM" },
+      { "id": "C", "text": "USING" },
+      { "id": "D", "text": "IMPLEMENTS" }
+    ],
+    "correctOptionIds": ["B"],
+    "explanation": ""
+  },
+  {
+    "id": 24,
+    "statement": "In a CDS-based application, you need to enforce authorization checks at the database level so that users can only access data they are permitted to see.\nWhich CDS annotation should you use to control authorization?",
+    "options": [
+      { "id": "A", "text": "@AccessControl" },
+      { "id": "B", "text": "@Authorization" },
+      { "id": "C", "text": "@Security" },
+      { "id": "D", "text": "@UserAccess" }
+    ],
+    "correctOptionIds": ["A"],
+    "explanation": ""
+  },
+  {
+    "id": 25,
+    "statement": "You are working with modern ABAP expressions and want to calculate aggregated values from an internal table using a functional programming approach instead of traditional loops.\nWhich expression should you use?",
+    "options": [
+      { "id": "A", "text": "LOOP" },
+      { "id": "B", "text": "REDUCE" },
+      { "id": "C", "text": "FILTER" },
+      { "id": "D", "text": "MAP" }
+    ],
+    "correctOptionIds": ["B"],
+    "explanation": ""
+  },
+  {
+    "id": 26,
+    "statement": "In a RAP application, you need to ensure that business rules are enforced before data is saved, such as checking for duplicate entries or invalid values.\nWhich RAP feature is responsible for ensuring this data consistency?",
+    "options": [
+      { "id": "A", "text": "Action" },
+      { "id": "B", "text": "Validation" },
+      { "id": "C", "text": "Projection" },
+      { "id": "D", "text": "Join" }
+    ],
+    "correctOptionIds": ["B"],
+    "explanation": ""
+  },
+  {
+    "id": 27,
+    "statement": "You are optimizing performance for an ABAP program that frequently reads data using unique keys, and fast lookup is critical.\nWhich internal table type provides the best performance for such operations?",
+    "options": [
+      { "id": "A", "text": "Standard" },
+      { "id": "B", "text": "Sorted" },
+      { "id": "C", "text": "Hashed" },
+      { "id": "D", "text": "Transparent" }
+    ],
+    "correctOptionIds": ["C"],
+    "explanation": ""
+  },
+  {
+    "id": 28,
+    "statement": "While working with CDS views, you need to extract a portion of a string field (for example, extracting month from a date string).\nWhich built-in CDS function should you use?",
+    "options": [
+      { "id": "A", "text": "SPLIT" },
+      { "id": "B", "text": "SUBSTRING" },
+      { "id": "C", "text": "LEFT" },
+      { "id": "D", "text": "CUT" }
+    ],
+    "correctOptionIds": ["B"],
+    "explanation": ""
+  },
+  {
+    "id": 29,
+    "statement": "You are implementing looping logic in ABAP to process records of an internal table one by one.\nWhich ABAP statement is most commonly used for iterating over internal tables?",
+    "options": [
+      { "id": "A", "text": "LOOP" },
+      { "id": "B", "text": "FOR" },
+      { "id": "C", "text": "DO" },
+      { "id": "D", "text": "WHILE" }
+    ],
+    "correctOptionIds": ["A"],
+    "explanation": ""
+  },
+  {
+    "id": 30,
+    "statement": "In an ABAP SQL query, you need to group records based on a specific column (for example, grouping sales data by region).\nWhich SQL clause should you use?",
+    "options": [
+      { "id": "A", "text": "GROUP BY" },
+      { "id": "B", "text": "ORDER BY" },
+      { "id": "C", "text": "FILTER" },
+      { "id": "D", "text": "SORT" }
+    ],
+    "correctOptionIds": ["A"],
+    "explanation": ""
+  },
+  {
+    "id": 31,
+    "statement": "In a RAP architecture, different layers handle different responsibilities such as UI exposure, business logic, and data persistence.\nWhich layer directly interacts with the database?",
+    "options": [
+      { "id": "A", "text": "Projection" },
+      { "id": "B", "text": "Behavior" },
+      { "id": "C", "text": "Data model" },
+      { "id": "D", "text": "Service" }
+    ],
+    "correctOptionIds": ["C"],
+    "explanation": ""
+  },
+  {
+    "id": 32,
+    "statement": "While defining a CDS view, you need to explicitly specify which fields uniquely identify each record in the result set.\nWhich keyword is used for this purpose?",
+    "options": [
+      { "id": "A", "text": "key" },
+      { "id": "B", "text": "primary" },
+      { "id": "C", "text": "unique" },
+      { "id": "D", "text": "index" }
+    ],
+    "correctOptionIds": ["A"],
+    "explanation": ""
+  },
+  {
+    "id": 33,
+    "statement": "You are developing an ABAP program where certain records must be removed from an internal table based on specific conditions.\nWhich statement should you use to delete such records?",
+    "options": [
+      { "id": "A", "text": "DELETE" },
+      { "id": "B", "text": "REMOVE" },
+      { "id": "C", "text": "ERASE" },
+      { "id": "D", "text": "CLEAR" }
+    ],
+    "correctOptionIds": ["A"],
+    "explanation": ""
+  },
+  {
+    "id": 34,
+    "statement": "You are writing an ABAP SQL query where only a single record is required based on a specific key condition, and performance is important.\nWhich statement is most appropriate?",
+    "options": [
+      { "id": "A", "text": "SELECT" },
+      { "id": "B", "text": "SELECT SINGLE" },
+      { "id": "C", "text": "FETCH" },
+      { "id": "D", "text": "READ" }
+    ],
+    "correctOptionIds": ["B"],
+    "explanation": ""
+  },
+  {
+    "id": 35,
+    "statement": "In a RAP-based application, you want to control which fields are exposed to the UI and hide technical or internal fields from end users.\nWhich RAP object is used to define this UI-specific field structure?",
+    "options": [
+      { "id": "A", "text": "Behavior" },
+      { "id": "B", "text": "Projection view" },
+      { "id": "C", "text": "Table" },
+      { "id": "D", "text": "Service" }
+    ],
+    "correctOptionIds": ["B"],
+    "explanation": ""
+  },
+  {
+    "id": 36,
+    "statement": "You are developing an ABAP report that processes user input text. The requirement is to standardize all user inputs into uppercase before storing or displaying them.\nGiven the following code:\nDATA lv_text TYPE string VALUE 'sap abap training'.\nTRANSLATE lv_text TO UPPER CASE.\nWRITE lv_text.\nWhat will be the output of this program?",
+    "options": [
+      { "id": "A", "text": "sap abap training" },
+      { "id": "B", "text": "SAP ABAP TRAINING" },
+      { "id": "C", "text": "Sap Abap Training" },
+      { "id": "D", "text": "Runtime error" }
+    ],
+    "correctOptionIds": ["B"],
+    "explanation": ""
+  },
+  {
+    "id": 37,
+    "statement": "You are working on a financial calculation program where integer division is performed to compute quotient values. The requirement is to store only integer results without decimals.\nGiven the following code:\nDATA lv_amount TYPE i VALUE 10.\nDATA lv_divisor TYPE i VALUE 3.\nDATA lv_result TYPE i.\nlv_result = lv_amount / lv_divisor.\nWRITE lv_result.\nWhat will be the output?",
+    "options": [
+      { "id": "A", "text": "3" },
+      { "id": "B", "text": "3.33" },
+      { "id": "C", "text": "4" },
+      { "id": "D", "text": "Runtime error" }
+    ],
+    "correctOptionIds": ["A"],
+    "explanation": ""
+  },
+  {
+    "id": 38,
+    "statement": "You are managing an internal table that stores numeric entries. The requirement is to remove specific values based on a condition.\nGiven the following code:\nDATA lt_numbers TYPE STANDARD TABLE OF i.\nAPPEND 1 TO lt_numbers.\nAPPEND 2 TO lt_numbers.\nAPPEND 3 TO lt_numbers.\nDELETE lt_numbers WHERE table_line = 1.\nWhat will be the final contents of the internal table?",
+    "options": [
+      { "id": "A", "text": "1, 2, 3" },
+      { "id": "B", "text": "2, 3" },
+      { "id": "C", "text": "1, 3" },
+      { "id": "D", "text": "Empty" }
+    ],
+    "correctOptionIds": ["B"],
+    "explanation": ""
+  },
+  {
+    "id": 39,
+    "statement": "You are processing string data and need to extract a substring from a given text for display purposes.\nGiven the following code:\nDATA lv_text TYPE string VALUE 'HELLO_WORLD'.\nWRITE lv_text+1(5).\nWhat will be the output?",
+    "options": [
+      { "id": "A", "text": "HELLO" },
+      { "id": "B", "text": "ELLO_" },
+      { "id": "C", "text": "LLO_W" },
+      { "id": "D", "text": "ELLO" }
+    ],
+    "correctOptionIds": ["B"],
+    "explanation": ""
+  },
+  {
+    "id": 40,
+    "statement": "You are writing a loop-based calculation in ABAP where a value is incremented multiple times. The logic must execute a fixed number of iterations and update the variable accordingly.\nGiven the following code:\nDATA lv_counter TYPE i VALUE 0.\nDO 3 TIMES.\nlv_counter = lv_counter + 2.\nENDDO.\nWRITE lv_counter.\nWhat will be the output?",
+    "options": [
+      { "id": "A", "text": "2" },
+      { "id": "B", "text": "4" },
+      { "id": "C", "text": "6" },
+      { "id": "D", "text": "8" }
+    ],
+    "correctOptionIds": ["C"],
+    "explanation": ""
+  },
+  {
+    "id": 41,
+    "statement": "ABAP core data services (CDS) and data modeling\nWhich of the following is a technique for defining access controls?",
+    "options": [
+      { "id": "A", "text": "Casting" },
+      { "id": "B", "text": "Redefiniton" },
+      { "id": "C", "text": "Singleton" },
+      { "id": "D", "text": "Inheritance" }
+    ],
+    "correctOptionIds": ["D"],
+    "explanation": ""
+  },
+  {
+    "id": 42,
+    "statement": "ABAP core data services (CDS) and data modeling\nGiven the following code excerpt that defines an SAP HANA database table:\nWhich field is defined incorrectly?",
+    "options": [
+      { "id": "A", "text": "field2" },
+      { "id": "B", "text": "field4" },
+      { "id": "C", "text": "field3" },
+      { "id": "D", "text": "field1" }
+    ],
+    "correctOptionIds": ["D"],
+    "explanation": ""
+  },
+  {
+    "id": 43,
+    "statement": "ABAP core data services (CDS) and data modeling\nGiven the following Core Data Services View Entity Data Definition:\n1. DEFINE VIEW ENTITY demo_cds_view_entity\n2. AS SELECT FROM spfli\n3. {\n4. cityfrom,\n5. cityto,\n6. carrid,\n7. connid\n8. }\nWhen you attempt to activate the definition, what will be the response?",
+    "options": [
+      { "id": "A", "text": "Activation error due to missing annotation \"@AbapCatalog.sqlViewName\"" },
+      { "id": "B", "text": "Activation error due to missing annotation \"@AccessControl.authorizationCheck\"" },
+      { "id": "C", "text": "Activation will be successful" },
+      { "id": "D", "text": "Activation error due to no key defined" }
+    ],
+    "correctOptionIds": ["D"],
+    "explanation": ""
+  },
+  {
+    "id": 44,
+    "statement": "ABAP core data services (CDS) and data modeling\nWhich of the following actions cause an indirect change to a database table requiring a table conversion?\nNote: There are 2 correct answers to this question.",
+    "options": [
+      { "id": "A", "text": "Changing the field labels of a data element that is used in the table definition." },
+      { "id": "B", "text": "Shortening the length of a domain used in a data element that is used in the table definition." },
+      { "id": "C", "text": "Deleting a field from a structure that is included in the table definition." },
+      { "id": "D", "text": "Renaming a field in a structure that is included in the table definition." }
+    ],
+    "correctOptionIds": ["B", "C"],
+    "explanation": ""
+  },
+  {
+    "id": 45,
+    "statement": "ABAP core data services (CDS) and data modeling\nIn CDS views, what do joins and associations have in common?\nNote: There are 2 correct answers to this question.",
+    "options": [
+      { "id": "A", "text": "The data sources are linked using an ON clause." },
+      { "id": "B", "text": "The field list can include fields of the linked table without specifying the name of the corresponding data source." },
+      { "id": "C", "text": "They can expose an entire data source without listing individual fields." },
+      { "id": "D", "text": "An alias can be assigned to the data sources and to the fields in the field list." }
+    ],
+    "correctOptionIds": ["A", "D"],
+    "explanation": ""
+  },
+  {
+    "id": 46,
+    "statement": "ABAP core data services (CDS) and data modeling\nYou want to define the following CDS view entity with an input parameter:\n- define view entity Z_CONVERT\n- with parameters i_currency : ???\nWhich of the following can you use to replace \"???\"?\nNote: There are 2 correct answers to this question.",
+    "options": [
+      { "id": "A", "text": "A built-in ABAP type" },
+      { "id": "B", "text": "A built-in ABAP Dictionary type" },
+      { "id": "C", "text": "A data element" },
+      { "id": "D", "text": "A component of an ABAP Dictionary structure" }
+    ],
+    "correctOptionIds": ["B", "C"],
+    "explanation": ""
+  },
+  {
+    "id": 47,
+    "statement": "ABAP core data services (CDS) and data modeling\nWhich of the following Core Data Services built-in functions returns a result of type INT4?\nNote: There are 2 correct answers to this question.",
+    "options": [
+      { "id": "A", "text": "dats_days_between" },
+      { "id": "B", "text": "dats_is_valid" },
+      { "id": "C", "text": "dats_add_months" },
+      { "id": "D", "text": "dats_add_days" }
+    ],
+    "correctOptionIds": ["A", "B"],
+    "explanation": ""
+  },
+  {
+    "id": 48,
+    "statement": "ABAP core data services (CDS) and data modeling\nWhich of the following types of Core Data Services Views can be used at the consumption layer?\nNote: There are 3 correct answers to this question.",
+    "options": [
+      { "id": "A", "text": "Table Function" },
+      { "id": "B", "text": "Analytical Query" },
+      { "id": "C", "text": "Transactional Interface" },
+      { "id": "D", "text": "Transactional Query" },
+      { "id": "E", "text": "Hierarchy" }
+    ],
+    "correctOptionIds": ["B", "D", "E"],
+    "explanation": ""
+  },
+  {
+    "id": 49,
+    "statement": "ABAP core data services (CDS) and data modeling\nIn class ZCL_CLASS_A, you use the statement DATA var TYPE ***\nWhat may stand in place of ***?\nNote: There are 2 correct answers to this question.",
+    "options": [
+      { "id": "A", "text": "The name of a domain from the ABAP Dictionary" },
+      { "id": "B", "text": "The name of a type defined privately in class ZCL_CLASS_A" },
+      { "id": "C", "text": "The name of a data element from the ABAP Dictionary" },
+      { "id": "D", "text": "The name of a type defined privately in another class" }
+    ],
+    "correctOptionIds": ["B", "C"],
+    "explanation": ""
+  },
+  {
+    "id": 50,
+    "statement": "ABAP core data services (CDS) and data modeling\nGiven the following Core Data Service View Entity Data Definition, when you attempt to activate the definition, what will be the response?",
+    "options": [
+      { "id": "A", "text": "Activation error because the key fields of the union do not match" },
+      { "id": "B", "text": "Activation error because the field types of the union do not match" },
+      { "id": "C", "text": "Activation successful" },
+      { "id": "D", "text": "Activation error because the field names of the union do not match" }
+    ],
+    "correctOptionIds": ["A"],
+    "explanation": ""
+  },
+  {
+    "id": 51,
+    "statement": "ABAP core data services (CDS) and data modeling\nWhat is the purpose of a foreign key relationship between two tables in the ABAP Dictionary?",
+    "options": [
+      { "id": "A", "text": "To document the relationship between the two tables" },
+      { "id": "B", "text": "To create a corresponding foreign key relationship in the database" },
+      { "id": "C", "text": "To ensure the integrity of data in the corresponding database tables" },
+      { "id": "D", "text": "(Not provided in source)" }
+    ],
+    "correctOptionIds": ["C"],
+    "explanation": ""
+  },
+  {
+    "id": 52,
+    "statement": "ABAP core data services (CDS) and data modeling\nGiven the following Core Data Service view entity data definition:\nWhich of the following ABAP SQL snippets are syntactically correct ways to provide a value for the parameter on line #4?\nNote: There are 2 correct answers to this question.",
+    "options": [
+      { "id": "A", "text": "...SELECT * FROM demo_cds_param_view_entity( p_date = '20230101') ..." },
+      { "id": "B", "text": "SELECT FROM demo_cds_param_view_entity( p_date: 20230101') ..." },
+      { "id": "C", "text": "...SELECT FROM demo_cds_param_view_entity( p_date = @( l_abap_context_info=>get_system_date()) ..." },
+      { "id": "D", "text": "SELECT FROM demo_cds_param_view_entity( p_date: $session.system_date) ..." }
+    ],
+    "correctOptionIds": ["A", "C"],
+    "explanation": ""
+  },
+  {
+    "id": 53,
+    "statement": "ABAP core data services (CDS) and data modeling\nYou have attached a system field to an input parameter of a CDS view entity as follows:\n- define view entity Z_ENTITY with parameters\n- @Environment.SystemField: #SYSTEM_LANGUAGE\n- language : spras...\nWhat are the effects of this annotation?\nNote: There are 2 correct answers to this question.",
+    "options": [
+      { "id": "A", "text": "It is no longer possible to pass your own value to the parameter." },
+      { "id": "B", "text": "The value of sy-langu will be passed to the CDS view automatically both when you use the CDS view in ABAP and in another CDS view entity (view on view)." },
+      { "id": "C", "text": "The value of sy-langu will be passed to the CDS view automatically when you use the CDS view in ABAP but not when you use it in another view entity." },
+      { "id": "D", "text": "You can still override the default value with a value of your own." }
+    ],
+    "correctOptionIds": ["A", "B"],
+    "explanation": ""
+  },
+  {
+    "id": 54,
+    "statement": "ABAP core data services (CDS) and data modeling\nWhich of the following are reasons that SAP recommends developing Core Data Services view entities as opposed to classic Core Data Services DDIC-based views?\nNote: There are 2 correct answers to this question.",
+    "options": [
+      { "id": "A", "text": "Simpler and stricter syntax" },
+      { "id": "B", "text": "Simplified syntax check" },
+      { "id": "C", "text": "Automated client handling" },
+      { "id": "D", "text": "Elimination of the need for a database view" }
+    ],
+    "correctOptionIds": ["C", "D"],
+    "explanation": ""
+  },
+  {
+    "id": 55,
+    "statement": "SAP clean core extensibility and ABAP cloud\nTo which of the following rules must extensions in SAP S/4HANA, public cloud edition adhere?\nNote: There are 2 correct answers to this question.",
+    "options": [
+      { "id": "A", "text": "Use CI/CD pipelines" },
+      { "id": "B", "text": "Use predefined extension points" },
+      { "id": "C", "text": "Use released APIs" },
+      { "id": "D", "text": "Build at the UX layer" }
+    ],
+    "correctOptionIds": ["B", "C"],
+    "explanation": ""
+  },
+  {
+    "id": 56,
+    "statement": "SAP clean core extensibility and ABAP cloud\nWhich of the following integration frameworks have been released for ABAP cloud development?\nNote: There are 3 correct answers to this question.",
+    "options": [
+      { "id": "A", "text": "CDS Views" },
+      { "id": "B", "text": "Business Add-ins (BAdIs)" },
+      { "id": "C", "text": "SOAP consumption" },
+      { "id": "D", "text": "Business events" },
+      { "id": "E", "text": "OData services" }
+    ],
+    "correctOptionIds": ["C", "D", "E"],
+    "explanation": ""
+  },
+  {
+    "id": 57,
+    "statement": "SAP clean core extensibility and ABAP cloud\nWhich of the following are reasons to use the side-by-side extensibility pattern?\nNote: There are 3 correct answers to this question.",
+    "options": [
+      { "id": "A", "text": "An extension enhances an existing SAP Fiori UI" },
+      { "id": "B", "text": "An extension is managed independently from SAP S/4HANA" },
+      { "id": "C", "text": "An extension uses its own data model with occasional consumption of data in SAP S/4HANA" },
+      { "id": "D", "text": "An extension implements reactive (event based) process extensions" },
+      { "id": "E", "text": "An extension runs in the same logical unit of work (LUW) as an SAP S/4HANA application" }
+    ],
+    "correctOptionIds": ["B", "C", "D"],
+    "explanation": ""
+  },
+  {
+    "id": 58,
+    "statement": "SAP clean core extensibility and ABAP cloud\nWhich of the following are personas under the SAP S/4HANA Cloud Extensibility Framework?\nNote: There are 2 correct answers to this question.",
+    "options": [
+      { "id": "A", "text": "Workflow Administrator" },
+      { "id": "B", "text": "Citizen Developer" },
+      { "id": "C", "text": "Report Writer" },
+      { "id": "D", "text": "Business Expert" }
+    ],
+    "correctOptionIds": ["B", "D"],
+    "explanation": ""
+  },
+  {
+    "id": 59,
+    "statement": "SAP clean core extensibility and ABAP cloud\nWhich of the following custom code use cases falls under Tier 1 extensibility guidelines?",
+    "options": [
+      { "id": "A", "text": "Apply an SAP note with manual corrections, for example a DDIC object from SAP Basis." },
+      { "id": "B", "text": "Create a wrapper class around SAP objects that have not been released yet." },
+      { "id": "C", "text": "Create a custom field on a DB table or CDS view via a released extension include." },
+      { "id": "D", "text": "Implement a user or customer exits, for example SAPMV45A." }
+    ],
+    "correctOptionIds": ["C"],
+    "explanation": ""
+  },
+  {
+    "id": 60,
+    "statement": "SAP clean core extensibility and ABAP cloud\nWhich of the following are rules that extensions in SAP S/4HANA Cloud, public edition must adhere to?\nNote: There are 3 correct answers to this question.",
+    "options": [
+      { "id": "A", "text": "Use tier 2 wrappers to enable access to non-released SAP APIs." },
+      { "id": "B", "text": "Use released remote or local SAP APIs." },
+      { "id": "C", "text": "Use cloud-enabled and released technologies." },
+      { "id": "D", "text": "Modify SAP objects in exceptional cases only." },
+      { "id": "E", "text": "Extend SAP objects through predefined extension points." }
+    ],
+    "correctOptionIds": ["B", "C", "E"],
+    "explanation": ""
+  },
+  {
+    "id": 61,
+    "statement": "SAP clean core extensibility and ABAP cloud\nWhat can you do in SAP S/4HANA Cloud, public edition?\nNote: There are 2 correct answers to this question.",
+    "options": [
+      { "id": "A", "text": "Use Web Dynpros" },
+      { "id": "B", "text": "Use ABAP Development Tools in Eclipse (ADT)" },
+      { "id": "C", "text": "Modify SAP objects" },
+      { "id": "D", "text": "Use SAP-released extension points" }
+    ],
+    "correctOptionIds": ["B", "D"],
+    "explanation": ""
+  },
+  {
+    "id": 62,
+    "statement": "SAP clean core extensibility and ABAP cloud\nWhich of the following enforce ABAP Cloud rules?\nNote: There are 2 correct answers to this question.",
+    "options": [
+      { "id": "A", "text": "ABAP platform reuse services" },
+      { "id": "B", "text": "ABAP compiler" },
+      { "id": "C", "text": "ABAP runtime checks" },
+      { "id": "D", "text": "ABAP release contracts" }
+    ],
+    "correctOptionIds": ["B", "D"],
+    "explanation": ""
+  },
+  {
+    "id": 63,
+    "statement": "SAP clean core extensibility and ABAP cloud\nWhich of the following models must you use to develop artifacts that expose ABAP-based backend services based on semantic data models?\nNote: There are 2 correct answers to this question.",
+    "options": [
+      { "id": "A", "text": "ABAP Programming Model for SAP Fiori" },
+      { "id": "B", "text": "Cloud Application Programming Model" },
+      { "id": "C", "text": "ABAP RESTful application programming model" },
+      { "id": "D", "text": "ABAP Cloud Development Model" }
+    ],
+    "correctOptionIds": ["A", "C"],
+    "explanation": ""
+  },
+  {
+    "id": 64,
+    "statement": "ABAP SQL and code pushdown\nWhat are some features of ABAP SQL?\nNote: There are 2 correct answers to this question.",
+    "options": [
+      { "id": "A", "text": "It is integrated in the ABAP programming language." },
+      { "id": "B", "text": "It is first processed by the Database Interface." },
+      { "id": "C", "text": "It is only valid on the HANA database." },
+      { "id": "D", "text": "It is directly executed on the HANA database." }
+    ],
+    "correctOptionIds": ["A", "B"],
+    "explanation": ""
+  },
+  {
+    "id": 65,
+    "statement": "ABAP SQL and code pushdown\nWhich of the following rules apply for dividing with ABAP SQL?\nNote: There are 3 correct answers to this question.",
+    "options": [
+      { "id": "A", "text": "Numeric function division(nominator, denominator, decimal places) accepts floating point input." },
+      { "id": "B", "text": "The division operator \"/\" accepts decimal input." },
+      { "id": "C", "text": "The division operator \"/\" accepts floating point input." },
+      { "id": "D", "text": "Numeric function div(nominator, denominator) expects only integer input." },
+      { "id": "E", "text": "Numeric function division(nominator, denominator, decimal places) accepts decimal input." }
+    ],
+    "correctOptionIds": ["A", "B", "D"],
+    "explanation": ""
+  },
+  {
+    "id": 66,
+    "statement": "ABAP SQL and code pushdown\nWhich of the following ABAP SQL aggregate functions accept an ABAP SQL expression (e.g. f1 + f2) as input?\nNote: There are 2 correct answers to this question.",
+    "options": [
+      { "id": "A", "text": "max()" },
+      { "id": "B", "text": "avg()" },
+      { "id": "C", "text": "sum()" },
+      { "id": "D", "text": "count(*)" }
+    ],
+    "correctOptionIds": ["B", "C"],
+    "explanation": ""
+  },
+  {
+    "id": 67,
+    "statement": "ABAP SQL and code pushdown\nIn a CDS view, where can a value help be defined?",
+    "options": [
+      { "id": "A", "text": "In the SQL console" },
+      { "id": "B", "text": "In a view definition" },
+      { "id": "C", "text": "In an annotation" },
+      { "id": "D", "text": "In an association" }
+    ],
+    "correctOptionIds": ["C"],
+    "explanation": ""
+  },
+  {
+    "id": 68,
+    "statement": "ABAP SQL and code pushdown\nYou want to extract date information of a flight date (f_info) and format it like yyyy-dd-mm.\nFor the extract_* functions to work, what can be the data dictionary types of f_info?\nNote: There are 3 correct answers to this question.",
+    "options": [
+      { "id": "A", "text": "TIMESTAMP" },
+      { "id": "B", "text": "TIMN" },
+      { "id": "C", "text": "UTCLONG" },
+      { "id": "D", "text": "DATS" },
+      { "id": "E", "text": "TIMS" }
+    ],
+    "correctOptionIds": ["A", "C", "D"],
+    "explanation": ""
+  },
+  {
+    "id": 69,
+    "statement": "ABAP SQL and code pushdown\nWhen you join two database tables, which of the following rules applies to the database fields you use in the join?",
+    "options": [
+      { "id": "A", "text": "They must be compared with an ON condition." },
+      { "id": "B", "text": "They must have the same name, e.g. col1 = col1." },
+      { "id": "C", "text": "They must always have an alias name." },
+      { "id": "D", "text": "They must be the same position in their table." }
+    ],
+    "correctOptionIds": ["A"],
+    "explanation": ""
+  },
+  {
+    "id": 70,
+    "statement": "ABAP SQL and code pushdown\nWhich of the following are valid ABAP SQL type conversions?\nNote: There are 3 correct answers to this question.",
+    "options": [
+      { "id": "A", "text": "CAST('field_f1' as CHAR(8)) AS f_chars" },
+      { "id": "B", "text": "CAST(29 as INT8) AS f_int8" },
+      { "id": "C", "text": "CAST(field_f2 as N(8)) AS f_n8" },
+      { "id": "D", "text": "CAST(34 as I) AS f_i34" },
+      { "id": "E", "text": "CAST(field_f5 as DEC(15,2)) AS f_dec_15_2" }
+    ],
+    "correctOptionIds": ["A", "B", "E"],
+    "explanation": ""
+  },
+  {
+    "id": 71,
+    "statement": "You need to extract the month from a date field (YYYYMMDD) in CDS.\nWhich function should you use?",
+    "options": [
+      { "id": "A", "text": "LEFT" },
+      { "id": "B", "text": "RIGHT" },
+      { "id": "C", "text": "SUBSTRING" },
+      { "id": "D", "text": "SPLIT" }
+    ],
+    "correctOptionIds": ["C"],
+    "explanation": ""
+  },
+  {
+    "id": 72,
+    "statement": "ABAP RESTful Application Programming Model\nIn a RESTful Application Programming object, where is the validation implementation code contained?",
+    "options": [
+      { "id": "A", "text": "Function" },
+      { "id": "B", "text": "Local class" },
+      { "id": "C", "text": "Subroutine" },
+      { "id": "D", "text": "Global class" }
+    ],
+    "correctOptionIds": ["B"],
+    "explanation": ""
+  },
+  {
+    "id": 73,
+    "statement": "ABAP RESTful Application Programming Model\nWhich language is used to add or change data of a business object in RESTful Application Programming?",
+    "options": [
+      { "id": "A", "text": "Entity manipulation language" },
+      { "id": "B", "text": "RAP editing language" },
+      { "id": "C", "text": "Data modification language" },
+      { "id": "D", "text": "Data manipulation language" }
+    ],
+    "correctOptionIds": ["D"],
+    "explanation": ""
+  },
+  {
+    "id": 74,
+    "statement": "ABAP RESTful Application Programming Model\nIn what order are objects created to generate a RESTful Application Programming application?",
+    "options": [
+      { "id": "A", "text": "Database table" },
+      { "id": "B", "text": "Data model view" },
+      { "id": "C", "text": "Projection view" },
+      { "id": "D", "text": "Service Definition" }
+    ],
+    "correctOptionIds": ["A", "B", "C", "D"],
+    "explanation": "Source also lists 'Service Binding' as the final step (E). Treat this as an ordering question rather than a single-answer MCQ."
+  },
+  {
+    "id": 75,
+    "statement": "ABAP RESTful Application Programming Model\nWhich RESTful Application Programming object can be used to organize the display of fields in an app?",
+    "options": [
+      { "id": "A", "text": "Projection view" },
+      { "id": "B", "text": "Metadata extension" },
+      { "id": "C", "text": "Data model view" },
+      { "id": "D", "text": "Service definition" }
+    ],
+    "correctOptionIds": ["B"],
+    "explanation": ""
+  },
+  {
+    "id": 76,
+    "statement": "ABAP RESTful Application Programming Model\nWhat RESTful Application Programming feature is used to ensure the uniqueness of a semantic key?",
+    "options": [
+      { "id": "A", "text": "Action" },
+      { "id": "B", "text": "Determination" },
+      { "id": "C", "text": "Validation" },
+      { "id": "D", "text": "(Not provided in source)" }
+    ],
+    "correctOptionIds": ["C"],
+    "explanation": ""
+  },
+  {
+    "id": 77,
+    "statement": "ABAP RESTful Application Programming Model\nWhat RESTful Application Programming object contains only the fields required for a particular app?",
+    "options": [
+      { "id": "A", "text": "Projection view" },
+      { "id": "B", "text": "Database view" },
+      { "id": "C", "text": "Data model view" },
+      { "id": "D", "text": "Metadata extension" }
+    ],
+    "correctOptionIds": ["D"],
+    "explanation": ""
+  },
+  {
+    "id": 78,
+    "statement": "ABAP RESTful Application Programming Model\nIn RESTful Application Programming, a business object contains which parts?\nNote: There are 2 correct answers to this question.",
+    "options": [
+      { "id": "A", "text": "Authentication rules" },
+      { "id": "B", "text": "Behaviour definition" },
+      { "id": "C", "text": "Process definition" },
+      { "id": "D", "text": "CDS view" }
+    ],
+    "correctOptionIds": ["B", "D"],
+    "explanation": ""
+  },
+  {
+    "id": 79,
+    "statement": "ABAP RESTful Application Programming Model\nAfter you created a database table in the RESTful Application Programming model, what do you create next?",
+    "options": [
+      { "id": "A", "text": "A data model view" },
+      { "id": "B", "text": "A service definition" },
+      { "id": "C", "text": "A metadata extension" },
+      { "id": "D", "text": "A projection view" }
+    ],
+    "correctOptionIds": ["A"],
+    "explanation": ""
+  },
+  {
+    "id": 80,
+    "statement": "ABAP RESTful Application Programming Model\nSetting a field to read-only in which object would make the field read-only in all applications of the RESTful Application Programming model?",
+    "options": [
+      { "id": "A", "text": "Projection view" },
+      { "id": "B", "text": "Behaviour definition" },
+      { "id": "C", "text": "Service definition" },
+      { "id": "D", "text": "Metadata extension" }
+    ],
+    "correctOptionIds": ["B"],
+    "explanation": ""
+  },
+  {
+    "id": 81,
+    "statement": "ABAP core data services (CDS) and data modeling\nYou have two database tables - ZDEPARTMENTS and ZEMPLOYEES. They are linked by a foreign key relationship:\nZEMPLOYEES is the foreign key table and ZDEPARTMENTS is the check table. A department may have any number of employees (including none at all).\nWhat is the correct cardinality of the foreign key relationship?",
+    "options": [
+      { "id": "A", "text": "[0..1,1]" },
+      { "id": "B", "text": "[0..*,1]" },
+      { "id": "C", "text": "[1,1]" },
+      { "id": "D", "text": "[1,1]" }
+    ],
+    "correctOptionIds": ["B"],
+    "explanation": ""
+  },
+  {
+    "id": 82,
+    "statement": "ABAP core data services (CDS) and data modeling\nWhich of the following are features of Core Data Services?\nNote: There are 3 correct answers to this question.",
+    "options": [
+      { "id": "A", "text": "Structured Query Language (SQL)" },
+      { "id": "B", "text": "Inheritance" },
+      { "id": "C", "text": "Associations" },
+      { "id": "D", "text": "Delegation" },
+      { "id": "E", "text": "Annotations" }
+    ],
+    "correctOptionIds": ["A", "C", "E"],
+    "explanation": ""
+  },
+  {
+    "id": 83,
+    "statement": "ABAP core data services (CDS) and data modeling\nYou have the following CDS definition:\ndefine view entity Z_ENTITY as select from Z_SOURCE1 as _Source1 association to Z_SOURCE2 as _Source2\n(The data sources are joined by the field carrier_id. The name of the corresponding field in Z_SOURCE2 is carrier_id.)\nWhich of the following ON conditions must you insert in place of \"???\"?",
+    "options": [
+      { "id": "A", "text": "ON $projection.Carrier = _Source2.carrier" },
+      { "id": "B", "text": "ON Z_Source1.carrier_id = Z_Source2.carrier_id" },
+      { "id": "C", "text": "ON $projection.Carrier = _Source2.carrier_id" },
+      { "id": "D", "text": "ON $projection.carrier_id = Z_Source2.carrier_id" }
+    ],
+    "correctOptionIds": ["D"],
+    "explanation": ""
+  },
+  {
+    "id": 84,
+    "statement": "ABAP core data services (CDS) and data modeling\nGiven the following code which defines an SAP HANA database table in SAP S/4HANA Cloud, public edition:\nYou are a consultant and the client wants you to extend this SAP database table with a new field called \"zz_countrycode\" on line #14.\nWhich of the following is the correct response?",
+    "options": [
+      { "id": "A", "text": "The database table can be extended whether extensibility enabled or not if it is assigned to a software component of type \"Standard ABAP\"." },
+      { "id": "B", "text": "The database table can be extended once it has been extensibility enabled by the customer." },
+      { "id": "C", "text": "The database table can be extended whether extensibility enabled or not if it is assigned to a software component of type \"ABAP Cloud\"." },
+      { "id": "D", "text": "The database table cannot be extended since it has not been extensibility enabled by SAP." }
+    ],
+    "correctOptionIds": ["C"],
+    "explanation": ""
+  },
+  {
+    "id": 85,
+    "statement": "ABAP core data services (CDS) and data modeling\nYou select a field flight_date with type DATS in the field list of a CDS view.\nWhich of the following expressions returns the 2-digit month from the field?\nNote: There are 2 correct answers to this question.",
+    "options": [
+      { "id": "A", "text": "left(right(flight_date, 6), 2)" },
+      { "id": "B", "text": "substring(flight_date, 5, 2)" },
+      { "id": "C", "text": "right(left(flight_date, 6), 2)" },
+      { "id": "D", "text": "substring(flight_date, 4, 2)" }
+    ],
+    "correctOptionIds": ["B", "C"],
+    "explanation": ""
+  },
+  {
+    "id": 86,
+    "statement": "Core ABAP programming\nWhat are some features of the current ABAP programming language?\nNote: There are 2 correct answers to this question.",
+    "options": [
+      { "id": "A", "text": "A data object's type can change at runtime." },
+      { "id": "B", "text": "Keywords are case-sensitive." },
+      { "id": "C", "text": "It has built-in database access." },
+      { "id": "D", "text": "The code is expression-based." }
+    ],
+    "correctOptionIds": ["C", "D"],
+    "explanation": ""
+  },
+  {
+    "id": 87,
+    "statement": "Core ABAP programming\nWhich of the following pre-defined ABAP data types is a complete data type?",
+    "options": [
+      { "id": "A", "text": "N" },
+      { "id": "B", "text": "C" },
+      { "id": "C", "text": "P" },
+      { "id": "D", "text": "D" }
+    ],
+    "correctOptionIds": ["C"],
+    "explanation": ""
+  },
+  {
+    "id": 88,
+    "statement": "Core ABAP programming\nConstructors have which of the following properties?\nNote: There are 2 correct answers to this question.",
+    "options": [
+      { "id": "A", "text": "The constructor is automatically called during instantiation." },
+      { "id": "B", "text": "The constructor can have importing parameters." },
+      { "id": "C", "text": "The constructor must be the first method called by the client." },
+      { "id": "D", "text": "The constructor can have returning parameters." }
+    ],
+    "correctOptionIds": ["A", "B"],
+    "explanation": ""
+  },
+  {
+    "id": 89,
+    "statement": "Core ABAP programming\nWhich function call returns 0?",
+    "options": [
+      { "id": "A", "text": "find(val = 'FIND Found found' sub = 'F' occ = -2 CASE = abap_true)" },
+      { "id": "B", "text": "find(val = 'find FOUND Found' sub = 'F' occ = -2 CASE = abap_false)" },
+      { "id": "C", "text": "find(val = 'FIND FOUND FOUND' sub = 'F')" },
+      { "id": "D", "text": "find(val = 'find Found FOUND' sub = 'F' occ = -2)" }
+    ],
+    "correctOptionIds": ["C"],
+    "explanation": ""
+  },
+  {
+    "id": 90,
+    "statement": "Core ABAP programming\nGiven the following ABAP code, which exception will be raised on execution?",
+    "options": [
+      { "id": "A", "text": "cx_sy_conversion_no_number" },
+      { "id": "B", "text": "cx_sy_zerodivide" },
+      { "id": "C", "text": "cx_sy_itab_line_not_found" },
+      { "id": "D", "text": "(Not provided in source)" }
+    ],
+    "correctOptionIds": ["A"],
+    "explanation": ""
+  },
+  {
+    "id": 91,
+    "statement": "Core ABAP programming\nTo give authorization to users, in which order are the artifacts being used?",
+    "options": [
+      { "id": "A", "text": "IAM app → Business Catalog → Business Role → Business User → Authorization Object" },
+      { "id": "B", "text": "IAM app → Business Role → Authorization Object → Business Catalog → Business User" },
+      { "id": "C", "text": "IAM app → Authorization Object → Business Catalog → Business Role → Business User" },
+      { "id": "D", "text": "IAM app → Business User → Business Catalog → Business Role → Authorization Object" }
+    ],
+    "correctOptionIds": ["D"],
+    "explanation": ""
+  },
+  {
+    "id": 92,
+    "statement": "Core ABAP programming\nWhen you work with a test class you can set up some prerequisites before the actual testing.\nIn which sequence will the following fixtures be called by the test environment?",
+    "options": [
+      { "id": "A", "text": "teardown()" },
+      { "id": "B", "text": "class_setup()" },
+      { "id": "C", "text": "class_teardown()" },
+      { "id": "D", "text": "setup()" }
+    ],
+    "correctOptionIds": ["B", "D", "A", "C"],
+    "explanation": "This is an ordering question. Source sequence: class_setup() → setup() → teardown() → class_teardown()."
+  },
+  {
+    "id": 93,
+    "statement": "Core ABAP programming\nHow can you control data access of a business user?\nNote: There are 3 correct answers to this question.",
+    "options": [
+      { "id": "A", "text": "Control general access implicitly via an Access Control object (define role)." },
+      { "id": "B", "text": "Control \"Read access\" implicitly via an Access Control object (define role)." },
+      { "id": "C", "text": "Control \"Create, Update, and Delete\" implicitly via an Access Control object (define role)." },
+      { "id": "D", "text": "Control \"Create, Update, and Delete\" via explicit check using AUTHORITY-CHECK." },
+      { "id": "E", "text": "Control the \"Read access\" via explicit check using AUTHORITY-CHECK." }
+    ],
+    "correctOptionIds": ["A", "D", "E"],
+    "explanation": ""
+  },
+  {
+    "id": 94,
+    "statement": "Core ABAP programming\nYou want to check the behavior of an ordinary class ZCL_ORDINARY with class LTCL_TEST.\nHow do you specify LTCL_TEST as a test class?",
+    "options": [
+      { "id": "A", "text": "Use the addition \"FOR TESTING\" in the class declaration of LTCL_TEST." },
+      { "id": "B", "text": "Use the addition \"FOR TESTING: LTCL_TEST\" in the class declaration of ZCL_ORDINARY." },
+      { "id": "C", "text": "Create a parameter in the SETUP method of LTCL_TEST and set its value to \"Test\"." },
+      { "id": "D", "text": "Create LTCL_TEST in a special package that is reserved for test classes." }
+    ],
+    "correctOptionIds": ["A"],
+    "explanation": ""
+  },
+  {
+    "id": 95,
+    "statement": "Core ABAP programming\nWhich of the following results in faster access to internal tables?\nNote: There are 3 correct answers to this question.",
+    "options": [
+      { "id": "A", "text": "In a sorted internal table, specifying the primary key completely." },
+      { "id": "B", "text": "In a standard internal table, specifying the primary key partially from the left without gaps." },
+      { "id": "C", "text": "In a sorted internal table, specifying the primary key partially from the left without gaps." },
+      { "id": "D", "text": "In a hashed internal table, specifying the primary key partially from the left without gaps." },
+      { "id": "E", "text": "In a hashed internal table, specifying the primary key completely." }
+    ],
+    "correctOptionIds": ["A", "C", "E"],
+    "explanation": ""
+  },
+  {
+    "id": 96,
+    "statement": "Core ABAP programming\nWhat can be translated?\nNote: There are 3 correct answers to this question.",
+    "options": [
+      { "id": "A", "text": "Content of a String variable" },
+      { "id": "B", "text": "Text symbol" },
+      { "id": "C", "text": "Text literal" },
+      { "id": "D", "text": "Message class" },
+      { "id": "E", "text": "Data element texts" }
+    ],
+    "correctOptionIds": ["B", "D", "E"],
+    "explanation": ""
+  },
+  {
+    "id": 97,
+    "statement": "Core ABAP programming\nGiven the following data definitions:\n- DATA: text TYPE string VALUE `Date 1972-04-01 is in ISO format`.\n- DATA: regex TYPE string VALUE `[0-9]{4}(-[0-9]{2}){2}`.\nIn which of the following functions can you use regular expressions?\nNote: There are 3 correct answers to this question.",
+    "options": [
+      { "id": "A", "text": "matches(val = text pcre = regex)" },
+      { "id": "B", "text": "reverse(val = text pcre = regex)" },
+      { "id": "C", "text": "find(val = text pcre = regex)" },
+      { "id": "D", "text": "condense(val = text pcre = regex)" },
+      { "id": "E", "text": "match(val = text pcre = regex)" }
+    ],
+    "correctOptionIds": ["A", "C", "E"],
+    "explanation": ""
+  },
+  {
+    "id": 98,
+    "statement": "Core ABAP programming\nWhen defining a METHOD, which parameter type can only have 1 value?",
+    "options": [
+      { "id": "A", "text": "CHANGING" },
+      { "id": "B", "text": "EXPORTING" },
+      { "id": "C", "text": "IMPORTING" },
+      { "id": "D", "text": "RETURNING" }
+    ],
+    "correctOptionIds": ["D"],
+    "explanation": ""
+  },
+  {
+    "id": 99,
+    "statement": "Core ABAP programming\nWhat is the syntax to access component carrier_name of structure connection?",
+    "options": [
+      { "id": "A", "text": "connection/carrier_name" },
+      { "id": "B", "text": "connection=>carrier_name" },
+      { "id": "C", "text": "connection->carrier_name" },
+      { "id": "D", "text": "connection-carrier_name" }
+    ],
+    "correctOptionIds": ["D"],
+    "explanation": ""
+  },
+  {
+    "id": 100,
+    "statement": "Core ABAP programming\nWhich internal table type allows unique and non-unique keys?",
+    "options": [
+      { "id": "A", "text": "Standard" },
+      { "id": "B", "text": "Hashed" },
+      { "id": "C", "text": "Sorted" },
+      { "id": "D", "text": "(Not provided in source)" }
+    ],
+    "correctOptionIds": ["C"],
+    "explanation": ""
+  },
+  {
+    "id": 101,
+    "statement": "Core ABAP programming\nWhat describes multi-column internal tables?",
+    "options": [
+      { "id": "A", "text": "They use one incomplete data type." },
+      { "id": "B", "text": "They use one complete data type." },
+      { "id": "C", "text": "They must contain nested components." },
+      { "id": "D", "text": "They are based on a structured row type." }
+    ],
+    "correctOptionIds": ["D"],
+    "explanation": ""
+  },
+  {
+    "id": 102,
+    "statement": "Object-oriented design\nWhat are valid statements?\nNote: There are 3 correct answers to this question.",
+    "options": [
+      { "id": "A", "text": "Instead of go_cl1 = NEW #(...) you could use go_if1 = NEW cl1(...)." },
+      { "id": "B", "text": "go_if1 may call method m1 with go_if1->m1(...)." },
+      { "id": "C", "text": "go_cl1 may call method m1 with go_cl1->if1~m1(...)." },
+      { "id": "D", "text": "Instead of go_cl1 = NEW #(...) you could use go_if1 = NEW #(...)." },
+      { "id": "E", "text": "go_if1 may call method m2 with go_if1->m2(...)." }
+    ],
+    "correctOptionIds": ["B", "C", "D"],
+    "explanation": ""
+  },
+  {
+    "id": 103,
+    "statement": "Object-oriented design\nYou want to document a global class with ABAP Doc.\nWhat do you need to consider?\nNote: There are 3 correct answers to this question.",
+    "options": [
+      { "id": "A", "text": "The documentation starts with \"!\"." },
+      { "id": "B", "text": "The documentation has to be positioned directly after the declarative statement." },
+      { "id": "C", "text": "The documentation can contain links to other repository object's documentation." },
+      { "id": "D", "text": "The documentation can be translated." },
+      { "id": "E", "text": "The documentation may contain tags like <strong></strong>." }
+    ],
+    "correctOptionIds": ["A", "C", "E"],
+    "explanation": ""
+  },
+  {
+    "id": 104,
+    "statement": "Object-oriented design\nWhat are some necessary parts of the singleton pattern?\nNote: There are 3 correct answers to this question.",
+    "options": [
+      { "id": "A", "text": "Constructor visibility is set to private." },
+      { "id": "B", "text": "Class creation is set to \"create private\"." },
+      { "id": "C", "text": "Class method to create the singleton instance is set to private." },
+      { "id": "D", "text": "Static attribute to store address of the singleton instance must exist." },
+      { "id": "E", "text": "Class method to create the singleton instance must exist." }
+    ],
+    "correctOptionIds": ["B", "D", "E"],
+    "explanation": ""
+  },
+  {
+    "id": 105,
+    "statement": "Object-oriented design\nIn a subclass sub1 you want to redefine a component of a superclass super1.\nHow do you achieve this?\nNote: There are 2 correct answers to this question.",
+    "options": [
+      { "id": "A", "text": "You add the clause REDEFINITION to the component in sub1." },
+      { "id": "B", "text": "You implement the redefined component for a second time in super1." },
+      { "id": "C", "text": "You add the clause REDEFINITION to the component in super1." },
+      { "id": "D", "text": "You implement the redefined component in sub1." }
+    ],
+    "correctOptionIds": ["A", "D"],
+    "explanation": ""
+  },
+  {
+    "id": 106,
+    "statement": "Object-oriented design\nWhen you create an exception class, what does SAP recommend you do?\nNote: There are 3 correct answers to this question.",
+    "options": [
+      { "id": "A", "text": "Inherit from cx_static_check, if you want a warning at design time that the exception can never be raised." },
+      { "id": "B", "text": "Define corresponding public attributes, if you want to pass context-specific values to placeholders of a message." },
+      { "id": "C", "text": "Implement interface if_t100_message, if you want to reuse messages from a message class." },
+      { "id": "D", "text": "Inherit from cx_no_check, if you want to reuse messages from a system exception class." },
+      { "id": "E", "text": "Inherit from cx_static_check, if you want a warning at design time that the exception will not be caught." }
+    ],
+    "correctOptionIds": ["B", "C", "E"],
+    "explanation": ""
+  },
+  {
+    "id": 107,
+    "statement": "Object-oriented design\nWhich statements apply to the TRY-ENDTRY construct?\nNote: There are 3 correct answers to this question.",
+    "options": [
+      { "id": "A", "text": "CATCH clauses should be organized ascending from most specific to most general." },
+      { "id": "B", "text": "A CLEANUP clause catches remaining exceptions." },
+      { "id": "C", "text": "A superclass in a CATCH clause catches exceptions of itself and of its subclasses." },
+      { "id": "D", "text": "A CATCH clause can be used as a handler for several exception classes." }
+    ],
+    "correctOptionIds": ["A", "C", "D"],
+    "explanation": ""
+  },
+  {
+    "id": 108,
+    "statement": "Object-oriented design\nYou have a superclass super1 and a subclass sub1 of super1. Each class has an instance constructor and a static constructor. The first statement of your program creates an instance of sub1.\nIn which sequence will the constructors be executed?",
+    "options": [
+      { "id": "A", "text": "Class constructor of super1" },
+      { "id": "B", "text": "Instance constructor of sub1" },
+      { "id": "C", "text": "Instance constructor of super1" },
+      { "id": "D", "text": "Class constructor of sub1" }
+    ],
+    "correctOptionIds": ["A", "D", "C", "B"],
+    "explanation": "Ordering: super1 class constructor → sub1 class constructor → super1 instance constructor → sub1 instance constructor."
+  },
+  {
+    "id": 109,
+    "statement": "Object-oriented design\nHow do you make class sub1 a subclass of class super1?",
+    "options": [
+      { "id": "A", "text": "In sub1 use clause \"INHERITING FROM super1\" in the DEFINITION part." },
+      { "id": "B", "text": "In super1 use clause \"sub1 REDEFINITION\" in the DEFINITION part." },
+      { "id": "C", "text": "In sub1 use clause \"INHERITING FROM super1\" in the IMPLEMENTATION part." },
+      { "id": "D", "text": "In super1 use clause \"sub1 REDEFINITION\" in the IMPLEMENTATION part." }
+    ],
+    "correctOptionIds": ["A"],
+    "explanation": ""
+  },
+  {
+    "id": 110,
+    "statement": "ABAP core data services (CDS) and data modeling\nGiven the following ABAP SQL statement excerpt from an ABAP program:\n1 SELECT SINGLE\n2 FROM spfli\n3 WHERE carrid = 'LH' AND connid = '0400'\n4 INTO @DATA(wa).\n...\nBased on this information, which of the following general settings should you set for the spfli database table?\nNote: There are 2 correct answers to this question.",
+    "options": [
+      { "id": "A", "text": "\"Load Unit\" to \"Column Loadable\"" },
+      { "id": "B", "text": "\"Storage Type\" to \"Column Store\"" },
+      { "id": "C", "text": "\"Storage Type\" to \"Row Store\"" },
+      { "id": "D", "text": "\"Load Unit\" to \"Page Loadable\"" }
+    ],
+    "correctOptionIds": ["A", "B"],
+    "explanation": ""
+  },
+  {
+    "id": 111,
+    "statement": "Core ABAP programming\nHow can you execute test classes?\nNote: There are 3 correct answers to this question.",
+    "options": [
+      { "id": "A", "text": "Interactively by calling function \"Run as a unit test\" from within the tested object." },
+      { "id": "B", "text": "As a mass test when releasing a transport request with the ABAP Transport Organizer." },
+      { "id": "C", "text": "Interactively by calling function \"Run as a unit test\" from within the test class." },
+      { "id": "D", "text": "Interactively during the release of transport request." },
+      { "id": "E", "text": "As a mass test when executing an ABAP Test Cockpit (ATC) check variant." }
+    ],
+    "correctOptionIds": ["A", "C", "E"],
+    "explanation": ""
+  },
+  {
+    "id": 112,
+    "statement": "Core ABAP programming\nWhat is a class defined as part of an ABAP program called?",
+    "options": [
+      { "id": "A", "text": "Local class" },
+      { "id": "B", "text": "Global class" },
+      { "id": "C", "text": "Local variable" },
+      { "id": "D", "text": "Global variable" }
+    ],
+    "correctOptionIds": ["A"],
+    "explanation": ""
+  },
+  {
+    "id": 113,
+    "statement": "Core ABAP programming\nWhich function call produces the string 'LORE IPSUM FACTUM'?",
+    "options": [
+      { "id": "A", "text": "to_upper( condense( 'Lore IpsumFactum' ) )" },
+      { "id": "B", "text": "from_mixed( val = 'LoreIpsumFactum' sep = ' ' )" },
+      { "id": "C", "text": "to_mixed( val = 'Lore IpsumFactum' sep = ' ' )" },
+      { "id": "D", "text": "condense( to_upper( 'LoreIpsumFactum' ) )" }
+    ],
+    "correctOptionIds": ["B"],
+    "explanation": ""
+  },
+  {
+    "id": 114,
+    "statement": "Core ABAP programming\nGiven this code:\nDATA(structure_variable) = REDUCE structure_type(\n  INIT h_structure_variable TYPE structure_type\n  FOR row IN source_itab\n  NEXT\n    h_structure_variable-f1 += row-f1\n    h_structure_variable-f2 += row-f2\n).\nWhich of the following statements are correct?\nNote: There are 2 correct answers to this question.",
+    "options": [
+      { "id": "A", "text": "Components of h_structure_variable will be copied to same-named components of structure_variable." },
+      { "id": "B", "text": "row is a predefined name and cannot be changed." },
+      { "id": "C", "text": "The REDUCE expression creates a loop over source_itab." },
+      { "id": "D", "text": "This REDUCE expression may produce a result of multiple rows." }
+    ],
+    "correctOptionIds": ["A", "C"],
+    "explanation": ""
+  },
+  {
+    "id": 115,
+    "statement": "Core ABAP programming\nWhich statement creates a reference variable for class CL_VEHICLE?",
+    "options": [
+      { "id": "A", "text": "TYPES lo_vehicle TYPE cl_vehicle." },
+      { "id": "B", "text": "DATA lo_vehicle TYPE REF TO cl_vehicle." },
+      { "id": "C", "text": "DATA lo_vehicle LIKE REF TO cl_vehicle." },
+      { "id": "D", "text": "DATA lo_vehicle TYPE REF OF cl_vehicle." }
+    ],
+    "correctOptionIds": ["B"],
+    "explanation": ""
+  },
+  {
+    "id": 116,
+    "statement": "Core ABAP programming\nGiven the following code:\nDATA gv_text1 TYPE string. \"#EC_NEEDED\nDATA gv_text2 TYPE string ##NEEDED.\nWhat are valid statements?\nNote: There are 2 correct answers to this question.",
+    "options": [
+      { "id": "A", "text": "#EC_NEEDED is not checked by the syntax checker." },
+      { "id": "B", "text": "##NEEDED is checked by the syntax checker." },
+      { "id": "C", "text": "The pseudo-comment is checked by the syntax checker." },
+      { "id": "D", "text": "The pragma is not checked by the syntax checker." }
+    ],
+    "correctOptionIds": ["A", "B"],
+    "explanation": ""
+  },
+  {
+    "id": 117,
+    "statement": "Core ABAP programming\nIn a booking record, how can you calculate the difference in days between the order date (type D) and the flight date (type D) of a flight?",
+    "options": [
+      { "id": "A", "text": "data(gv_diff_days) = conv d( gs_booking-order_date - gs_booking-flight_date)." },
+      { "id": "B", "text": "data(gv_diff_days) = gs_booking-flight_date - gs_booking-order_date." },
+      { "id": "C", "text": "data(gv_diff_days) = conv d( gs_booking-flight_date - gs_booking-order_date)." },
+      { "id": "D", "text": "data(gv_diff_days) = gs_booking-order_date - gs_booking-flight_date." }
+    ],
+    "correctOptionIds": ["D"],
+    "explanation": ""
+  },
+  {
+    "id": 118,
+    "statement": "In Object-Oriented ABAP development, you are designing a reusable framework where multiple classes should share common behavior while still allowing specialized implementations.\nWhich of the following concepts are fundamental to achieving this design?\nNote: There are 3 correct answers.",
+    "options": [
+      { "id": "A", "text": "Encapsulation to protect internal state" },
+      { "id": "B", "text": "Inheritance to reuse existing logic" },
+      { "id": "C", "text": "Polymorphism to allow different implementations" },
+      { "id": "D", "text": "Compilation to optimize execution" }
+    ],
+    "correctOptionIds": ["A", "B", "C"],
+    "explanation": ""
+  },
+  {
+    "id": 119,
+    "statement": "In a CDS-based data model, you need to define a relationship between two entities such that related data can be accessed when required, without enforcing a physical join at all times.\nWhich CDS feature should you use to model this requirement?",
+    "options": [
+      { "id": "A", "text": "Join" },
+      { "id": "B", "text": "Association" },
+      { "id": "C", "text": "Annotation" },
+      { "id": "D", "text": "Grouping" }
+    ],
+    "correctOptionIds": ["B"],
+    "explanation": ""
+  },
+  {
+    "id": 120,
+    "statement": "ABAP SQL and code pushdown\nYou want to join two database tables, T_CARRIER and T_CONNECTIONS, to retrieve all carriers, whether they have corresponding connections or not.\nWhich statements would achieve this?\nNote: There are 2 correct answers to this question.",
+    "options": [
+      { "id": "A", "text": "SELECT FROM t_carrier LEFT OUTER JOIN t_connections ON ..." },
+      { "id": "B", "text": "SELECT FROM t_carrier INNER JOIN t_connections ON ..." },
+      { "id": "C", "text": "SELECT FROM t_connections RIGHT OUTER JOIN t_carrier ON ..." },
+      { "id": "D", "text": "SELECT FROM t_carrier LEFT INNER JOIN t_connections ON ..." }
+    ],
+    "correctOptionIds": ["A", "C"],
+    "explanation": ""
+  }
+]
